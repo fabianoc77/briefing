@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Briefing - Design de Criativos</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --bg-color: #f3f4f6;
+            --text-color: #1f2937;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #6b7280;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-color);
+            font-size: 1.1rem;
+        }
+
+        .helper-text {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .objective-badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 30px;
+        }
+
+        button:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Briefing Criativo</h1>
+            <p class="subtitle">Preencha a estrutura abaixo para gerar a demanda para o designer.</p>
+        </header>
+
+        <!-- Configuração do FormSubmit -->
+        <form action="https://formsubmit.co/fabianomktr3r@gmail.com" method="POST">
+            
+            <!-- Configurações Ocultas (Assunto do email e Redirecionamento) -->
+            <input type="hidden" name="_subject" value="Novo Briefing de Criativo (Social Media)">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <!-- Redireciona de volta para a mesma página ou uma página de obrigado se desejar -->
+            <input type="hidden" name="_next" value="https://formsubmit.co/el/success">
+
+            <!-- Informações Gerais -->
+            <div class="form-group" style="border-left-color: #333;">
+                <label>Nome do Projeto / Cliente</label>
+                <input type="text" name="Nome_Cliente" placeholder="Ex: Lançamento Curso X" required>
+            </div>
+
+            <!-- Slide 1 -->
+            <div class="form-group">
+                <span class="objective-badge">Objetivo: Parar o Scroll</span>
+                <label>Slide 1: Capa (Quebra visual + Título)</label>
+                <span class="helper-text">Qual o título impactante e a ideia visual principal?</span>
+                <textarea name="Slide_1_Capa" placeholder="Descreva o título principal e a sugestão de imagem..." required></textarea>
+            </div>
+
+            <!-- Slide 2-3 -->
+            <div class="form-group">
+                <span class="objective-badge">Objetivo: Prender Atenção</span>
+                <label>Slides 2–3: Promessa + Retenção</label>
+                <span class="helper-text">Qual a promessa clara e a "armadilha" para manter a pessoa lendo?</span>
+                <textarea name="Slide_2_3_Retencao" placeholder="Ex: 'Neste post vou te mostrar como...' / Contextualização do problema..." required></textarea>
+            </div>
+
+            <!-- Slide 4-6 -->
+            <div class="form-group">
+                <span class="objective-badge">Objetivo: Provar Autoridade</span>
+                <label>Slides 4–6: Conteúdo Denso</label>
+                <span class="helper-text">Entrega de valor: dados, passo a passo ou insights profundos.</span>
+                <textarea name="Slide_4_6_Conteudo" placeholder="Detalhamento técnico, explicação do método ou dados..." required></textarea>
+            </div>
+
+            <!-- Slide 7-8 -->
+            <div class="form-group">
+                <span class="objective-badge">Objetivo: Incentivar Salvamento</span>
+                <label>Slides 7–8: Resumo / Checklist</label>
+                <span class="helper-text">Um resumo prático ou checklist ("Print de ouro").</span>
+                <textarea name="Slide_7_8_Resumo" placeholder="Checklist final, resumo em tópicos..." required></textarea>
+            </div>
+
+            <!-- Final -->
+            <div class="form-group">
+                <span class="objective-badge">Objetivo: Conversão via DM</span>
+                <label>Slide Final: CTA (Chamada para Ação)</label>
+                <span class="helper-text">Focado em conversa. Ex: "Comente MAPA".</span>
+                <input type="text" name="Slide_Final_CTA" placeholder="Ex: Me chama no privado com a palavra 'MAPA'" required>
+            </div>
+
+            <!-- Observações -->
+            <div class="form-group" style="border-left-color: #9ca3af;">
+                <label>Observações Extras para o Designer</label>
+                <textarea name="Observacoes_Extras" placeholder="Referências visuais, cores específicas, links de inspiração..."></textarea>
+            </div>
+
+            <button type="submit">Enviar Briefing para Designer</button>
+        </form>
+    </div>
+
+</body>
+</html>
